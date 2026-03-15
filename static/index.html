@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatterBox</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <div id="join-screen">
+    <div class="join-box">
+      <p class="join-eyebrow">ChatterBox v1.0</p>
+      <h1 class="join-title">Join the chat</h1>
+      <p class="join-sub">Pick a username to enter.</p>
+
+      <p class="field-label">Your username</p>
+      <input class="field-input" id="username-input" type="text"
+             maxlength="20" placeholder="e.g. Alice, coder99…" autocomplete="off" />
+
+      <button class="join-btn" id="join-btn">Enter Room →</button>
+      <p class="join-err" id="join-err"></p>
+    </div>
+  </div>
+
+  
+  <div id="app">
+
+    
+    <div class="topbar">
+      <div class="topbar-channel">
+        <span class="topbar-hash">#</span>
+        <span class="topbar-room-name" id="tb-room-name">general</span>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-online">
+          <div class="online-dot"></div>
+          <span id="online-count">0 online</span>
+        </div>
+        <div class="vdiv"></div>
+        <div class="phase-tag">Phase 2 — PvP Live ⚡</div>
+      </div>
+    </div>
+
+    
+    <div class="layout">
+
+      
+      <div class="sidebar-left">
+        <div class="app-header">
+          <div class="app-icon">CB</div>
+          <span class="app-name">ChatSpace</span>
+        </div>
+        <div class="s-heading">Channels</div>
+        <div class="room-list" id="room-list"></div>
+        <div class="user-footer">
+          <div class="u-avatar" id="footer-avatar">
+            <span id="footer-initial">?</span>
+          </div>
+          <div class="u-info">
+            <div class="u-name" id="footer-username">—</div>
+            <div class="u-tag">● Online</div>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="chat-area">
+        <div class="chat-header">
+          <span class="topbar-hash"></span>
+          <span class="ch-name" id="ch-name">general</span>
+          <div class="ch-right">
+            <button class="ch-btn">🔍 Search</button>
+            <button class="ch-btn">👥 Members</button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages">
+          <div class="day-divider">Today</div>
+        </div>
+
+        <div class="typing-row" id="typing-row"></div>
+
+        <div class="input-area">
+          <div class="input-box">
+            <span class="input-icon">📎</span>
+            <input id="msg-input" type="text"
+                   placeholder="Connecting to server…"
+                   disabled />
+            <span class="input-icon"></span>
+            <button class="send-btn" id="send-btn" disabled>↑</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-right">
+        <div class="sr-heading">Members</div>
+        <div class="member-list" id="member-list">
+          <div class="member-section">Online — 0</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
